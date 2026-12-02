@@ -1,0 +1,51 @@
+{
+  "item": {
+    "id": "979855900686",
+    "restype": "watchface",
+    "name": "腕上棋牌·低延迟蓝牙联机",
+    "description": "- 牌类：斗地主、干瞪眼\n- 棋类：五子棋、中国象棋、围棋\n\n**斗地主** 是三人叫分制，菜单里可以切换干瞪眼。另外有混儿・炸弹玩法，三人对局，人机或联机都能开。\n\n**五子棋** 走十五路棋盘，连五即胜。\n\n**象棋** 走中国象棋规则，可以选执红先手、执黑后手或随机。\n\n**围棋** 支持九路和十三路，数子法结算，黑贴 7.5 目。\n\n**联机怎么玩**\n\n联机走蓝牙。二到三只手环可以同桌，空位由电脑补上，人不齐也能开局。同一个房间还可以有别的 `\n\n手环观战，观战不占座位。有人掉线，等 15 秒之内回来还能接着打。找房间可以看附近的房间、自己创建房间，也可以让另一只手环用 Nings Club 扫一扫直接加入。\n\n**电脑对手**\n\n电脑对手分简单、普通、困难三档，一个人也能开局。\n\n**手感细节**\n\n在对局里可以改名、发快捷语（比如卡布奇诺那句）、泼水桶；支持托管和代打，有出牌提示、战绩记录和存档，轮到你出牌时会震动。界面可以竖屏也可以横屏，出牌速度能调。\n\n暂时仅支持9p及10p用户，后续小屏会逐步适配",
+    "preview": [
+      "media/豆包 (1)_副本.png",
+      "media/豆包 (7).png",
+      "media/50560b54-003b-4b29-822a-84b190900765.png",
+      "media/豆包 (3).png",
+      "media/豆包 (4).png",
+      "media/豆包 (5).png",
+      "media/豆包 (6).png"
+    ],
+    "icon": "media/豆包 (9) (1).png",
+    "cover": "media/豆包 (10) (1).png",
+    "author": [
+      {
+        "name": "NanoShell",
+        "bindABAccount": true
+      },
+      {
+        "name": "宁升2网络科技",
+        "bindABAccount": false
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "购买入口",
+      "url": "https://www.nsof.top/resource.php?id=180",
+      "icon": "download-simple"
+    }
+  ],
+  "downloads": {
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/宁升腕上棋牌-9Pro-3.1.190-测试版19.bin",
+      "versionCode": 65536
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/宁升腕上棋牌-10Pro-3.101.043-测试版19.bin",
+      "versionCode": 65536
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
